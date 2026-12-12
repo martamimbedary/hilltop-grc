@@ -4,11 +4,7 @@ This repository contains the formal Governance, Risk, and Compliance (GRC) found
 
 ## Live GitHub Pages Site
 
-Once GitHub Pages is enabled on your repository (`Settings` -> `Pages` -> `Source: Deploy from a branch` -> Branch: `main`, Folder: `/docs`), your live site will be available at:
-
-`https://<your-github-username>.github.io/<your-repo-name>/`
-
-*(Replace `<your-github-username>` and `<your-repo-name>` with your GitHub username and repository name after publishing.)*
+Visit👉🏼 https://martamimbedary.github.io/hilltop-grc/
 
 ## Deliverables Included
 
