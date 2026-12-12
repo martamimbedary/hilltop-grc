@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risk Register | Hilltop Guest House ISO 27001 GRC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Hilltop Guest House <span>ISO 27001 GRC</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" class="">Overview</a>
+<a href="charter.html" class="">Charter</a>
+<a href="asset-inventory.html" class="">Asset Inventory</a>
+<a href="gap-analysis.html" class="">Gap Analysis</a>
+<a href="risk-register.html" class="active">Risk Register</a>
+<a href="acceptable-use-policy.html" class="">AUP</a>
+<a href="access-control-policy.html" class="">Access Control</a>
+<a href="implementation-plan.html" class="">Implementation Plan</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <div class="doc-header">
+      <div>
+        <h1>ISO 27001 Risk Register</h1>
+        <p>17 assessed risks (10 Critical, 5 High, 2 Low) mapped to hotel assets and gaps</p>
+      </div>
+      <div>
+        <a class="btn btn-secondary" href="files/reports/risk_register.csv">Download Raw CSV (.csv)</a>
+        <a class="btn btn-primary" href="index.html">Back to Portal</a>
+      </div>
+    </div>
+    <section class="doc-body">
+      <div class="legend-grid">
+        <div class="legend-box">
+          <h3>Likelihood Scale (1&ndash;5)</h3>
+          <ul><li><strong>1</strong> &mdash; Rare</li><li><strong>2</strong> &mdash; Unlikely</li><li><strong>3</strong> &mdash; Possible</li><li><strong>4</strong> &mdash; Likely</li><li><strong>5</strong> &mdash; Almost certain</li></ul>
+        </div>
+        <div class="legend-box">
+          <h3>Impact Scale (1&ndash;5)</h3>
+          <ul><li><strong>1</strong> &mdash; Negligible</li><li><strong>2</strong> &mdash; Minor</li><li><strong>3</strong> &mdash; Modarate</li><li><strong>4</strong> &mdash; Major</li><li><strong>5</strong> &mdash; Catestrophic</li></ul>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Risk ID</th><th>Asset</th><th>Identified Gap</th><th>Risk Description</th><th>Likelihood</th><th>Impact</th><th>Risk Score</th><th>Risk Rating</th><th>Suggested Mitigation</th><th>Effort</th><th>Related Risks</th></tr></thead>
+        <tbody><tr><td>1</td><td>Front desk management terminals</td><td>Lack of a formal maintenance and security management process aligned with the CIA triad</td><td>Unauthorized access to sensitive customer/visitor data (Confidentiality); alteration or corruption of check-in and operational records (Integrity); unexpected hardware or software downtime that disrupts front-desk operations (Availability).</td><td>4</td><td>4</td><td>16</td><td><span class="badge badge-high">High</span></td><td>Write and implement a maintenance and security management process (patching, access control, monitoring, scheduled maintenance) with an assigned owner and an annual review.</td><td>Medium</td><td>2</td></tr><tr><td>2</td><td>Front desk management terminals</td><td>Lack of documentation, acknowledgement and implementation of secure disposal and re-use</td><td>Credentials, customer PII and payment information may be leaked from retired or re-used terminals.</td><td>4</td><td>4</td><td>16</td><td><span class="badge badge-high">High</span></td><td>Document a secure disposal and re-use procedure (certified data wiping per NIST SP 800-88, disposal records, sign-off) and enforce it with a checklist and periodic audit.</td><td>Low</td><td>1; 4; 17</td></tr><tr><td>3</td><td>Point of sale (POS) terminals</td><td>Lack of a formal maintenance and security management process aligned with the CIA triad</td><td>Disruption of customer services and payment processing; possible compromise of payment data or transaction records.</td><td>4</td><td>4</td><td>16</td><td><span class="badge badge-high">High</span></td><td>Write and implement a maintenance and security management process for POS terminals (patching, access control, monitoring, scheduled maintenance) with an assigned owner and an annual review.</td><td>Medium</td><td>4</td></tr><tr><td>4</td><td>Point of sale (POS) terminals</td><td>Lack of documentation, acknowledgement and implementation of secure disposal and re-use</td><td>Payment card data, customer PII and user credentials may be leaked from retired or re-used terminals.</td><td>4</td><td>5</td><td>20</td><td><span class="badge badge-critical">Critical</span></td><td>Document a secure disposal and re-use procedure (certified data wiping per NIST SP 800-88, disposal records, sign-off) and enforce it with a checklist and periodic audit.</td><td>Low</td><td>2; 3; 17</td></tr><tr><td>5</td><td>Guest Wi-Fi access point</td><td>No clear documentation on network management and maintenance; default credentials in use</td><td>Unauthorized access to the Wi-Fi access point; the network may be compromised or attacked.</td><td>4</td><td>4</td><td>16</td><td><span class="badge badge-high">High</span></td><td>Document network management and maintenance, change default credentials immediately, and check compliance regularly.</td><td>Low</td><td>6; 15</td></tr><tr><td>6</td><td>Guest Wi-Fi access point</td><td>No information on client separation</td><td>An attacker on the guest network can monitor or attack other clients&#x27; activity.</td><td>4</td><td>5</td><td>20</td><td><span class="badge badge-critical">Critical</span></td><td>Enable client (AP) isolation and separate the guest network from internal networks (VLAN), then verify by testing.</td><td>Low</td><td>5; 16</td></tr><tr><td>7</td><td>Property management system (PMS)</td><td>No documentation on secure authentication and how it is handled</td><td>Improper access management may lead to unauthorized access and financial losses.</td><td>4</td><td>5</td><td>20</td><td><span class="badge badge-critical">Critical</span></td><td>Implement secure authentication for online and offline access (strong passwords, MFA where possible, role-based access) and document it.</td><td>Medium</td><td>8</td></tr><tr><td>8</td><td>Property management system (PMS)</td><td>No documentation on secure software configuration</td><td>If the system is compromised, there is no secure baseline to restore it to, which delays recovery.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Define a secure baseline configuration, document it, and keep a tested restore procedure.</td><td>Medium</td><td>7</td></tr><tr><td>9</td><td>Online booking portal and website</td><td>Regular backups are not kept separate from the website</td><td>A compromise or failure of the website could also destroy its backups, leading to data loss.</td><td>4</td><td>5</td><td>20</td><td><span class="badge badge-critical">Critical</span></td><td>Set up a separate secondary backup system (offsite or isolated) with current security standards, and test restores regularly.</td><td>Medium</td><td>14</td></tr><tr><td>10</td><td>Online booking portal provider</td><td>Provider holds no security certification</td><td>The provider&#x27;s security posture is unverified, which may lead to security incidents affecting guest and booking data.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Request a recognized certification (e.g., ISO 27001, SOC 2, PCI DSS where relevant) or change the service provider.</td><td>Medium</td><td>11</td></tr><tr><td>11</td><td>Guest database</td><td>No documentation on data accessibility</td><td>Guest data may be accessed by unauthorized persons.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Document who may access guest data and why (role-based access), and verify that it meets current security standards.</td><td>Medium</td><td>10</td></tr><tr><td>12</td><td>CCTV surveillance system and NVR</td><td>No planning for cabling security</td><td>Cables may be cut, tampered with or damaged, causing loss of surveillance coverage and recordings.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Apply strict cabling security policies (protected cable routes, tamper protection, regular inspections) and check compliance regularly.</td><td>Medium</td><td></td></tr><tr><td>13</td><td>Electronic door lock controller system</td><td>No information on changing default credentials</td><td>Default credentials could let anyone gain access to the controller and unlock rooms.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Change default credentials immediately and document credential management for the controller.</td><td>Low</td><td></td></tr><tr><td>14</td><td>Employee records and payroll data</td><td>No secondary backups</td><td>Loss of the main data could cause financial damage and disrupt payroll.</td><td>4</td><td>4</td><td>16</td><td><span class="badge badge-high">High</span></td><td>Add a secure secondary backup and test restores regularly.</td><td>Medium</td><td>9</td></tr><tr><td>15</td><td>Smart TV Wi-Fi access point</td><td>No clear documentation on network management and maintenance; default credentials in use</td><td>The network may become unavailable or be misused.</td><td>3</td><td>1</td><td>3</td><td><span class="badge badge-low">Low</span></td><td>Document network management and maintenance, change default credentials, and check compliance regularly.</td><td>Low</td><td>5; 16</td></tr><tr><td>16</td><td>Smart TV Wi-Fi access point</td><td>No information on client separation</td><td>The security of connected clients may be compromised.</td><td>3</td><td>1</td><td>3</td><td><span class="badge badge-low">Low</span></td><td>Enable client separation on the network.</td><td>Low</td><td>6; 15</td></tr><tr><td>17</td><td>Hard drives and backup hard drives</td><td>No information on disposal of hard drives and re-use of backup hard drives</td><td>Unauthorized access to all data associated with the company.</td><td>5</td><td>5</td><td>25</td><td><span class="badge badge-critical">Critical</span></td><td>Define and follow a secure disposal and re-use process (certified wiping or physical destruction, disposal records).</td><td>Low</td><td>2; 4</td></tr></tbody>
+      </table>
+    </section>
+    
+    <footer class="footer">
+      Hilltop Guest House &middot; ISO/IEC 27001:2022 GRC Package &middot; Static Documentation Portal
+    </footer>
+  </main>
+</body>
+</html>

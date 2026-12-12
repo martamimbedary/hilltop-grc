@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Access Control Policy (POL-ACP-002) | Hilltop Guest House ISO 27001 GRC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Hilltop Guest House <span>ISO 27001 GRC</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" class="">Overview</a>
+<a href="charter.html" class="">Charter</a>
+<a href="asset-inventory.html" class="">Asset Inventory</a>
+<a href="gap-analysis.html" class="">Gap Analysis</a>
+<a href="risk-register.html" class="">Risk Register</a>
+<a href="acceptable-use-policy.html" class="">AUP</a>
+<a href="access-control-policy.html" class="active">Access Control</a>
+<a href="implementation-plan.html" class="">Implementation Plan</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <div class="doc-header">
+      <div>
+        <h1>Access Control Policy (POL-ACP-002)</h1>
+        <p>Logical and physical access governance, authentication, and least privilege</p>
+      </div>
+      <div>
+        <a class="btn btn-secondary" href="files/policies/access_control_policy.md">View Raw Markdown (.md)</a>
+        <a class="btn btn-primary" href="index.html">Back to Portal</a>
+      </div>
+    </div>
+    <article class="doc-body">
+      <h1>Access Control Policy</h1>
+<p><strong>Document ID:</strong> POL-ACP-002<br />
+<strong>Organization:</strong> Hilltop Guest House<br />
+<strong>Framework Alignment:</strong> ISO/IEC 27001:2022 (Annex A.5.15 – Access Control, A.5.16 – Identity Management, A.5.17 – Authentication Information, A.5.18 – Access Rights, A.8.2 – Privileged Access Rights, A.8.3 – Information Access Restriction, A.8.5 – Secure Authentication)<br />
+<strong>Version:</strong> 1.0<br />
+<strong>Effective Date:</strong> 21 November 2026<br />
+<strong>Review Cycle:</strong> Annual<br />
+<strong>Policy Owner:</strong> Compliance Coordinator &amp; IT Administrator<br />
+<strong>Approved By:</strong> Business Owner  </p>
+<hr />
+<h2>1. Purpose</h2>
+<p>The purpose of this Access Control Policy is to establish formal requirements for granting, managing, authenticating, reviewing, and revoking logical and physical access to Hilltop Guest House information systems, facilities, and sensitive data. Proper access governance prevents unauthorized access to guest Personally Identifiable Information (PII), payment card environments, operational systems, and guest accommodations.</p>
+<h2>2. Scope</h2>
+<p>This policy governs all user identities, authentication mechanisms, role permissions, and physical access controls across Hilltop Guest House, covering:
+- <strong>Core Systems &amp; Applications:</strong> Property Management System (PMS), Online Booking Portal &amp; Website admin console, Payment Gateway Service API, Accounting &amp; Financial Software, Cloud Email &amp; Communications Suite (Microsoft), and Electronic Door Lock System Controller.
+- <strong>Data Repositories:</strong> Guest Database (PII &amp; Booking History), Employee Records &amp; Payroll Data (local server), and encrypted Backup External Hard Drives.
+- <strong>Network &amp; Physical Infrastructure:</strong> Main Office Wi-Fi Router &amp; Firewall, Guest Wi-Fi Access Points (Mesh), Smart TV management interfaces, Front Desk and POS terminals, Back Office Server Rack, Security Room/CCTV NVR, and all 20 guest rooms.</p>
+<h2>3. Policy Statements</h2>
+<h3>3.1 Core Access Principles</h3>
+<ul>
+<li><strong>Least Privilege:</strong> Users shall be granted only the minimum level of logical and physical access necessary to perform their assigned job responsibilities.</li>
+<li><strong>Need-to-Know:</strong> Access to sensitive repositories—including the Guest Database (PII), payment records, CCTV footage, and Employee/Payroll records—is restricted strictly to authorized personnel whose duties require it.</li>
+<li><strong>Segregation of Duties:</strong> Critical financial, administrative, and system administration tasks must be separated where feasible (e.g., front-desk staff process bookings, while the Finance Manager and Business Owner oversee refunds, accounting reconciliation, and payroll).</li>
+</ul>
+<h3>3.2 User Account Provisioning &amp; Lifecycle Management</h3>
+<ul>
+<li><strong>Unique Identification:</strong> Every employee, manager, and contractor must be assigned a unique individual user account. Shared or generic accounts (such as "frontdesk1" or "admin") are strictly prohibited on the PMS, POS terminals, booking portal, and administrative laptops.</li>
+<li><strong>Onboarding &amp; Approval:</strong> New user access requests must be approved by the relevant department lead (Front Desk Manager, Restaurant Manager, Finance Manager, or General Manager) and provisioned by the IT Administrator prior to system use.</li>
+<li><strong>Role Changes &amp; Transfers:</strong> When an employee changes roles (e.g., moving from seasonal restaurant staff to front-desk reception), previous role permissions must be revoked before or simultaneously with granting new permissions.</li>
+<li><strong>Termination &amp; Offboarding:</strong> Upon voluntary or involuntary termination, all logical access (PMS, POS, Microsoft email, VPN/admin portals) and physical access (master keycards, office/safe keys) must be revoked <strong>immediately</strong> (within 2 hours for standard departures, and prior to or at the exact time of notice for involuntary terminations).</li>
+</ul>
+<h3>3.3 Role-Based Access Control (RBAC) Matrix</h3>
+<p>Access to Hilltop Guest House systems is assigned according to standardized operational roles:
+- <strong>Business Owner / General Manager:</strong> Administrative oversight across PMS reporting, financial summaries, and policy approvals; privileged system changes require IT Administrator coordination.
+- <strong>IT Administrator:</strong> Privileged administrative access to Main Office Router/Firewall, Guest Wi-Fi mesh controllers, Electronic Door Lock Controller software, Microsoft 365 tenant, and local server maintenance.
+- <strong>Front Desk &amp; Reservations Staff:</strong> Standard user access to PMS check-in/check-out modules, reservation schedules, and guest keycard issuance; restricted from bulk guest database exports, system configuration, and payroll data.
+- <strong>Restaurant &amp; Bar Staff:</strong> Role-restricted POS terminal PIN/login for order entry and card terminal processing; no access to PMS guest PII, back-office financial software, or administrative networks.
+- <strong>Finance Manager &amp; HR:</strong> Restricted access to Accounting &amp; Financial Software, Payment Gateway reconciliation reports, and the isolated Employee Records &amp; Payroll local server.
+- <strong>Housekeeping &amp; Maintenance Lead:</strong> Physical keycard access limited to assigned shift schedules and service areas; Maintenance Lead holds restricted administrative access to Electronic Door Lock Controller maintenance functions under IT oversight.</p>
+<h3>3.4 Password &amp; Secure Authentication Standards (ISO A.5.17 &amp; A.8.5)</h3>
+<ul>
+<li><strong>Elimination of Default Credentials:</strong> All vendor default passwords and PINs on hardware and software—specifically <strong>Guest Wi-Fi Access Points</strong>, <strong>Smart TV administrative menus</strong>, <strong>Electronic Door Lock System Controllers</strong>, routers, and NVR devices—must be changed prior to deployment and verified quarterly.</li>
+<li><strong>Password Complexity:</strong> Passwords for administrative and standard accounts must be at least <strong>12 characters</strong> long (14+ characters for privileged/admin accounts) and combine uppercase letters, lowercase letters, numbers, and special characters. Passwords must not be reused across systems or written down.</li>
+<li><strong>Multi-Factor Authentication (MFA):</strong> MFA is mandatory for all remote access, Cloud Email &amp; Communications Suite accounts, PMS administrative accounts, Online Booking Portal management consoles, Payment Gateway dashboards, and Accounting Software.</li>
+<li><strong>Session Lock &amp; Timeout:</strong> Front Desk terminals, POS terminals, and administrative workstations must automatically lock after no more than <strong>5 minutes</strong> of inactivity (2 minutes for POS terminals) and require re-authentication.</li>
+</ul>
+<h3>3.5 Privileged Access &amp; Network Access Control</h3>
+<ul>
+<li>Privileged/administrator accounts must be separate from daily operational accounts and used strictly for system maintenance, patching, and configuration changes.</li>
+<li>Network access is enforced via VLAN segmentation and firewall rules isolating Guest Wi-Fi and Smart TVs from internal administrative, PMS, POS, and CCTV networks, with AP client isolation enabled on guest networks.</li>
+</ul>
+<h3>3.6 Physical Access Controls</h3>
+<ul>
+<li>Access to the <strong>Back Office Server Rack</strong>, <strong>Security Room (CCTV NVR)</strong>, and <strong>Back Office Safe</strong> (containing encrypted backup drives) is restricted solely to the Business Owner, General Manager, and IT Administrator.</li>
+<li>Front-desk keycard encoders must remain inside the protected reception perimeter and never be left unattended while logged in.</li>
+</ul>
+<h3>3.7 Periodic Access Reviews</h3>
+<ul>
+<li><strong>Monthly:</strong> The Compliance Coordinator and IT Administrator audit PMS and Online Booking Portal access logs for anomalies.</li>
+<li><strong>Quarterly:</strong> Department heads review active user accounts, role privileges, and physical keycard assignments to remove dormant or unnecessary access.</li>
+</ul>
+<h2>4. Compliance &amp; Exceptions</h2>
+<p>Any temporary exception to this policy requires documented risk justification approved in writing by the <strong>Compliance Coordinator</strong> and <strong>Business Owner</strong> with a defined expiration date. Non-compliance is subject to disciplinary action under Hilltop Guest House HR and GRC policies.</p>
+    </article>
+    
+    <footer class="footer">
+      Hilltop Guest House &middot; ISO/IEC 27001:2022 GRC Package &middot; Static Documentation Portal
+    </footer>
+  </main>
+</body>
+</html>

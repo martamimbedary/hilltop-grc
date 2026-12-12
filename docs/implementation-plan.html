@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 27001 Control Implementation Plan (PLAN-IMP-001) | Hilltop Guest House ISO 27001 GRC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Hilltop Guest House <span>ISO 27001 GRC</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" class="">Overview</a>
+<a href="charter.html" class="">Charter</a>
+<a href="asset-inventory.html" class="">Asset Inventory</a>
+<a href="gap-analysis.html" class="">Gap Analysis</a>
+<a href="risk-register.html" class="">Risk Register</a>
+<a href="acceptable-use-policy.html" class="">AUP</a>
+<a href="access-control-policy.html" class="">Access Control</a>
+<a href="implementation-plan.html" class="active">Implementation Plan</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <div class="doc-header">
+      <div>
+        <h1>ISO 27001 Control Implementation Plan (PLAN-IMP-001)</h1>
+        <p>90-day risk-driven remediation roadmap (November 2026 – February 2027)</p>
+      </div>
+      <div>
+        <a class="btn btn-secondary" href="files/policies/implementation_plan.md">View Raw Markdown (.md)</a>
+        <a class="btn btn-primary" href="index.html">Back to Portal</a>
+      </div>
+    </div>
+    <article class="doc-body">
+      <h1>ISO 27001 Control Implementation Plan</h1>
+<p><strong>Document ID:</strong> PLAN-IMP-001<br />
+<strong>Organization:</strong> Hilltop Guest House<br />
+<strong>Framework Alignment:</strong> ISO/IEC 27001:2022 Annex A<br />
+<strong>Version:</strong> 1.0<br />
+<strong>Effective Date:</strong> 21 November 2026<br />
+<strong>Plan Owner:</strong> Compliance Coordinator<br />
+<strong>Approved By:</strong> Business Owner  </p>
+<hr />
+<h2>1. Overview &amp; Prioritization Strategy</h2>
+<p>This Control Implementation Plan translates the findings from the <strong>ISO 27001 Gap Analysis</strong> (<code>reports/gap_analysis.md</code>) and <strong>Risk Register</strong> (<code>reports/risk_register.csv</code>) into concrete remediation tasks, assigned owners, and target completion dates for <strong>Hilltop Guest House</strong>.</p>
+<p>Remediation is structured into three risk-driven phases over a 90-day rollout window (November 2026 – February 2027):
+- <strong>Phase 1 (Immediate / Days 1–30 — Critical Risk Quick Wins):</strong> Remediate Critical risks (Score 20–25) involving default credentials, network client isolation, physical lock controller security, and baseline policy rollout.
+- <strong>Phase 2 (Short-Term / Days 31–60 — Authentication, Backups &amp; Configuration):</strong> Establish formal authentication controls, isolated secondary backups, secure software baselines, and physical cabling/equipment maintenance procedures.
+- <strong>Phase 3 (Medium-Term / Days 61–90 — Supplier Governance, Disposal &amp; Verification):</strong> Enforce third-party vendor security assessments, certified media disposal workflows, staff training verification, and internal audit sign-off.</p>
+<hr />
+<h2>2. Control Implementation Roadmap</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action ID</th>
+<th style="text-align: left;">Risk ID(s)</th>
+<th style="text-align: left;">ISO 27001:2022 Control</th>
+<th style="text-align: left;">Target Asset(s)</th>
+<th style="text-align: left;">Concrete Action &amp; Deliverable</th>
+<th style="text-align: left;">Risk Rating</th>
+<th style="text-align: left;">Action Owner</th>
+<th style="text-align: left;">Target Due Date</th>
+<th style="text-align: left;">Verification / Success Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>IMP-01</strong></td>
+<td style="text-align: left;">Risk 13</td>
+<td style="text-align: left;"><strong>A.8.9</strong> Configuration management</td>
+<td style="text-align: left;">Electronic Door Lock System Controller</td>
+<td style="text-align: left;">Immediately change all default administrator passwords/PINs on the Electronic Door Lock Controller; document credential storage in the encrypted IT vault.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">Maintenance Lead &amp; IT Administrator</td>
+<td style="text-align: left;">28 Nov 2026</td>
+<td style="text-align: left;">Default login fails; new complex password verified and logged in credential inventory.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-02</strong></td>
+<td style="text-align: left;">Risk 5, 6, 15, 16</td>
+<td style="text-align: left;"><strong>A.8.20</strong> Network security &amp; <strong>A.8.22</strong> Segregation of networks</td>
+<td style="text-align: left;">Guest Wi-Fi Access Points (Mesh) &amp; Smart TV Units</td>
+<td style="text-align: left;">Change default admin credentials on all mesh APs and Smart TVs; enable AP client isolation; verify VLAN firewall isolation from internal PMS/POS networks; document network SOP.</td>
+<td style="text-align: left;">Critical (20)</td>
+<td style="text-align: left;">IT Administrator / Network Admin</td>
+<td style="text-align: left;">05 Dec 2026</td>
+<td style="text-align: left;">Penetration/ping test confirms guest devices cannot reach internal VLANs or peer clients.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-03</strong></td>
+<td style="text-align: left;">Risk 11</td>
+<td style="text-align: left;"><strong>A.5.15</strong> Access control &amp; <strong>A.5.20</strong> Supplier agreements</td>
+<td style="text-align: left;">Guest Database (PII &amp; Booking History)</td>
+<td style="text-align: left;">Publish and enforce the <strong>Access Control Policy</strong> (<code>POL-ACP-002</code>) and <strong>Acceptable Use Policy</strong> (<code>POL-AUP-001</code>); define RBAC matrix for guest PII access and collect signed staff acknowledgements.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">Compliance Coordinator &amp; Front Desk Manager</td>
+<td style="text-align: left;">10 Dec 2026</td>
+<td style="text-align: left;">100% signed policy acknowledgements; PMS/DB permissions match RBAC matrix.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-04</strong></td>
+<td style="text-align: left;">Risk 7, 8</td>
+<td style="text-align: left;"><strong>A.8.5</strong> Secure authentication &amp; <strong>A.8.9</strong> Configuration management</td>
+<td style="text-align: left;">Property Management System (PMS)</td>
+<td style="text-align: left;">Enforce strong password rules (12+ chars) and MFA for all PMS accounts; document secure PMS configuration baseline and test system restore procedure.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">Operations Manager &amp; IT Administrator</td>
+<td style="text-align: left;">20 Dec 2026</td>
+<td style="text-align: left;">MFA active on all PMS logins; documented baseline config and restore test report saved.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-05</strong></td>
+<td style="text-align: left;">Risk 9, 14</td>
+<td style="text-align: left;"><strong>A.8.13</strong> Information backup</td>
+<td style="text-align: left;">Online Booking Portal &amp; Employee/Payroll Server</td>
+<td style="text-align: left;">Configure automated daily offsite/isolated secondary backups separate from the web server and local payroll server; encrypt backups (AES-256) and execute a test restoration.</td>
+<td style="text-align: left;">Critical (20)</td>
+<td style="text-align: left;">IT Administrator &amp; Finance Manager</td>
+<td style="text-align: left;">30 Dec 2026</td>
+<td style="text-align: left;">Isolated backup logs confirm daily runs; documented test restore completed without data loss.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-06</strong></td>
+<td style="text-align: left;">Risk 12</td>
+<td style="text-align: left;"><strong>A.7.12</strong> Cabling security</td>
+<td style="text-align: left;">CCTV Surveillance System &amp; NVR</td>
+<td style="text-align: left;">Inspect all CCTV and NVR cable runs; install protective conduit/tamper-resistant covers in accessible corridors and lock the Security Room NVR cabinet; establish quarterly inspection checklist.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">Security Officer &amp; Maintenance Lead</td>
+<td style="text-align: left;">10 Jan 2027</td>
+<td style="text-align: left;">Physical inspection sign-off confirming zero exposed cables and locked NVR enclosure.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-07</strong></td>
+<td style="text-align: left;">Risk 1, 3</td>
+<td style="text-align: left;"><strong>A.7.13</strong> Equipment maintenance</td>
+<td style="text-align: left;">Front Desk Management Terminals &amp; POS Terminals</td>
+<td style="text-align: left;">Establish a formal quarterly maintenance and patching schedule (OS/POS firmware updates, antivirus checks, hardware inspection) aligned with the CIA triad and PCI-DSS.</td>
+<td style="text-align: left;">High (16)</td>
+<td style="text-align: left;">Front Desk Manager, Restaurant Manager &amp; IT Admin</td>
+<td style="text-align: left;">20 Jan 2027</td>
+<td style="text-align: left;">Signed maintenance schedule and Q1 patching/inspection log completed.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-08</strong></td>
+<td style="text-align: left;">Risk 2, 4, 17</td>
+<td style="text-align: left;"><strong>A.7.14</strong> Secure disposal or re-use of equipment</td>
+<td style="text-align: left;">Front Desk Terminals, POS Terminals &amp; Backup Hard Drives</td>
+<td style="text-align: left;">Document and enforce a Secure Disposal &amp; Re-Use SOP requiring certified data sanitization (NIST SP 800-88) or physical destruction before hardware retirement/re-use, with signed disposal certificates.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">IT Administrator &amp; Compliance Coordinator</td>
+<td style="text-align: left;">02 Feb 2027</td>
+<td style="text-align: left;">Approved Disposal SOP and Equipment Disposal Log template active in GRC repository.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-09</strong></td>
+<td style="text-align: left;">Risk 10</td>
+<td style="text-align: left;"><strong>A.5.23</strong> Information security for use of cloud services</td>
+<td style="text-align: left;">Online Booking Portal Provider</td>
+<td style="text-align: left;">Request formal security attestations (ISO 27001, SOC 2 Type II, or PCI-DSS AoC) and SLA/DPA addenda from the online booking portal vendor; evaluate alternative certified vendors if non-compliant.</td>
+<td style="text-align: left;">Critical (25)</td>
+<td style="text-align: left;">Business Owner &amp; Compliance Coordinator</td>
+<td style="text-align: left;">15 Feb 2027</td>
+<td style="text-align: left;">Vendor compliance dossier filed or vendor transition plan approved by Business Owner.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>IMP-10</strong></td>
+<td style="text-align: left;">All Risks</td>
+<td style="text-align: left;"><strong>A.6.3</strong> Information security awareness, education and training</td>
+<td style="text-align: left;">All Hotel &amp; Restaurant Staff</td>
+<td style="text-align: left;">Conduct mandatory security awareness, phishing, PCI-DSS handling, and policy training for all full-time, part-time, and seasonal staff; perform initial monthly PMS/booking log audit.</td>
+<td style="text-align: left;">High (16)</td>
+<td style="text-align: left;">Compliance Coordinator</td>
+<td style="text-align: left;">20 Feb 2027</td>
+<td style="text-align: left;">100% staff training completion log and first monthly access audit report signed off.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Governance, Tracking &amp; Reporting</h2>
+<ul>
+<li><strong>Bi-Weekly Progress Reviews:</strong> The <strong>Compliance Coordinator</strong> will track task status against target due dates and report blockers to the <strong>Business Owner</strong> every two weeks.</li>
+<li><strong>Evidence Collection:</strong> For every completed action (<code>IMP-01</code> through <code>IMP-10</code>), the assigned Action Owner must upload verification artifacts (screenshots, configuration exports, signed checklists, or vendor certificates) to the GRC evidence folder for internal audit readiness.</li>
+<li><strong>Risk Register Updates:</strong> Upon verification of each control, the Compliance Coordinator will update the corresponding residual risk score in <code>reports/risk_register.csv</code> and report residual risk posture during the annual Management Review.</li>
+</ul>
+    </article>
+    
+    <footer class="footer">
+      Hilltop Guest House &middot; ISO/IEC 27001:2022 GRC Package &middot; Static Documentation Portal
+    </footer>
+  </main>
+</body>
+</html>

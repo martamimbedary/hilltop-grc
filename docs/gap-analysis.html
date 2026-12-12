@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISO 27001 Gap Analysis | Hilltop Guest House ISO 27001 GRC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Hilltop Guest House <span>ISO 27001 GRC</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" class="">Overview</a>
+<a href="charter.html" class="">Charter</a>
+<a href="asset-inventory.html" class="">Asset Inventory</a>
+<a href="gap-analysis.html" class="active">Gap Analysis</a>
+<a href="risk-register.html" class="">Risk Register</a>
+<a href="acceptable-use-policy.html" class="">AUP</a>
+<a href="access-control-policy.html" class="">Access Control</a>
+<a href="implementation-plan.html" class="">Implementation Plan</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    
+    <div class="doc-header">
+      <div>
+        <h1>ISO 27001 Gap Analysis</h1>
+        <p>Control gap assessment across Hilltop Guest House assets (ISO/IEC 27001:2022 Annex A)</p>
+      </div>
+      <div>
+        <a class="btn btn-secondary" href="files/reports/gap_analysis.md">View Raw Markdown (.md)</a>
+        <a class="btn btn-primary" href="index.html">Back to Portal</a>
+      </div>
+    </div>
+    <article class="doc-body">
+      <table>
+<thead>
+<tr>
+<th>Asset ID</th>
+<th>Asset Description</th>
+<th>Current State</th>
+<th>Gap</th>
+<th>ISO 27001:2022 Annex A Control(s)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Front Desk Management Terminal</td>
+<td>Entrance is Protected, whole area is within Security perimeter, Secure working area, clear desk clear screen, No information about equipment  maintanance and Secure disposal or re-use</td>
+<td>1. Equipment Shall be maintained considering CIA triad</td>
+<td>A.7.13 Equipment maintenance</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>2. Documention, Acknowledgement and implementation of the secure disposal and re-use of the Front desk management terminal</td>
+<td>A.7.14 Secure disposal or re-use of the equipments</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Point of Sale (POS) Terminal</td>
+<td>Within secure perimeter, has secure access, physical security monitoring, secure cabling, clear desk clear screen, equipments  in protected area</td>
+<td>3. Equipment Shall be maintained considering CIA triad</td>
+<td>A.7.13 Equipment maintenance</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>4. Documention, Acknowledgement and implementation of the secure disposal and re-use of the Front desk management terminal</td>
+<td>A.7.14 Secure disposal or re-use of the equipments</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Guest Wi-Fi Access Points (Mesh)</td>
+<td>Public wifi is availabe, separated from internal network by network segmentation and firewall is implemented</td>
+<td>5. No clear documentation on netork management and maintance, and default credential usage</td>
+<td>A.8.20 Network Security</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>6. No info on client separation</td>
+<td>A.8.22 Segregation of networks</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Property Management System (PMS)</td>
+<td>Cloud based PMS as SaaS, Cloud firewall is integrated by the SaaS provider, Logs are recorded in the cloud, software updates are automatic in cloud, has cloud backup services, Information access restriction is implemented</td>
+<td>7. No documentation on secure authentication and how it is handled</td>
+<td>A.8.5 Secure Authentication</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>8. No documentation on secure software configuration</td>
+<td>A.8.9 Configuration management</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Online Booking Portal &amp; Website</td>
+<td>Involves regular software updates, usages HTTPS, secure admin access, web application firewall is implemented, has response plan if anything is compromised.</td>
+<td>9. Regular backups aren't kept separate from the website</td>
+<td>A.8.13 Information backup</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>10. Booking provider doesn't have certification</td>
+<td>A.5.23  Information security for use of cloud services</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Guest Database (PII &amp; Booking History)</td>
+<td>Data is encrypted, Stored in the cloud with separate backups</td>
+<td>11. No documentation on data accessibility</td>
+<td>A.5.20 Addressing information security within supplier agreements</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>7</td>
+<td>CCTV Surveillance System &amp; NVR</td>
+<td>Network is secured via network segmentation and firewalls</td>
+<td>12. No planning on Cabling security</td>
+<td>A.7.12 Cabling security</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Administrative Laptops (Staff)</td>
+<td>Involves secure area, regular maintanance, secure disposal and re-use</td>
+<td>-</td>
+<td>-</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Electronic Door Lock System Controller</td>
+<td>The system is isolated from guest network, involves regular maintanance</td>
+<td>13. No info about changing default credential</td>
+<td>A.8.9 Configuration management</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Payment Gateway Service API</td>
+<td>Managed by third party cloud service providers</td>
+<td>-</td>
+<td>-</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Employee Records &amp; Payroll Data</td>
+<td>data is stored in local sever, is encrypted and isolated as least priviledge access says</td>
+<td>14. No secondary backups</td>
+<td>A.8.13 Information backup</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Cloud Email &amp; Communications Suite</td>
+<td>Provided by Microsoft cloud services</td>
+<td>-</td>
+<td>-</td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td>Main Office Wi-Fi Router &amp; Firewall</td>
+<td>Uses network segmentation, firewalls, involves client separation  and is under regular maintanace</td>
+<td>-</td>
+<td>-</td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td>Accounting &amp; Financial Software</td>
+<td>Undergoes regular updates, usage is separated from the rest of the network</td>
+<td>-</td>
+<td>-</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Smart TV Units (Guest Rooms)</td>
+<td>uses guest network</td>
+<td>15. No clear documentation on netork management and maintance, and default credential usage</td>
+<td>A.8.20 Network Security</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>16. No info on client separation</td>
+<td>A.8.22 Segregation of networks</td>
+<td>Not implemented</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Backup External Hard Drive (Local)</td>
+<td>Is in secure area, access is isolated, data is encrypted</td>
+<td>17. No info on disposal of the hard drive and the re-use</td>
+<td>A.7.14 Secure disposal or re-use of equipment</td>
+<td>Not implemented</td>
+</tr>
+</tbody>
+</table>
+    </article>
+    
+    <footer class="footer">
+      Hilltop Guest House &middot; ISO/IEC 27001:2022 GRC Package &middot; Static Documentation Portal
+    </footer>
+  </main>
+</body>
+</html>
