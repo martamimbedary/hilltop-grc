@@ -24,24 +24,3 @@ Once GitHub Pages is enabled on your repository (`Settings` -> `Pages` -> `Sourc
 
 Raw `.md` and `.csv` copies are also mirrored inside `docs/files/` so every direct source link works on GitHub Pages when serving from `/docs`.
 
-## Local Testing & GitHub Pages Deployment
-
-1. **Test locally before pushing:**
-   ```bash
-   cd docs
-   python3 -m http.server 8000
-   ```
-   Open `http://localhost:8000` in your browser and verify that every navigation link, formatted view, and raw `.md`/`.csv` download opens cleanly.
-
-2. **Commit and push to GitHub:**
-   ```bash
-   git add .
-   git commit -m "Compile final GRC static site in docs/ for GitHub Pages"
-   git push origin main
-   ```
-
-3. **Enable GitHub Pages:**
-   - Open your repository on GitHub and go to **Settings** -> **Pages**.
-   - Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-   - Select branch **`main`** and folder **`/docs`**, then click **Save**.
-   - Wait 1–2 minutes for the Pages build to finish, open the published URL to verify all links, and replace the placeholder URL at the top of this `README.md` with your live URL.
